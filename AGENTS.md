@@ -13,6 +13,7 @@
 - Keep the solution proportionate. Do not add optional retry, concurrency, caching, or infrastructure work to the implementation unless the user explicitly chooses an extension.
 - Pair with the user by explaining design choices and asking them to reason through tradeoffs. Keep them able to explain and change every submitted line.
 - Before coding, agree on the implementation approach and immediate task. Then work in small reviewable steps, checking the required behaviors in `ASSIGNMENT.md`.
+- In service code, add concise comments that link non-obvious behavior to the relevant numbered requirements in `ASSIGNMENT.md`. In tests, use Given/When/Then comments and explain which acceptance rule each scenario verifies.
 - Keep `TECHNICAL_NOTE.md` within the README's half-page limit. Mark unknowns as questions instead of inventing time spent, test results, or production claims.
 
 ## Local setup
